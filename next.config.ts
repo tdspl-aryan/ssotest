@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
     "192.124.120.108",
     "192.124.120.139",
     "192.124.120.135",
+    "sso-test-nine.vercel.app",
   ],
   experimental: {
     agentFeedback: true,
